@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Future of Urban Green Spaces | CityScape Journal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      background-color: #f9fafb;
+    }
+
+    /* Header & Navigation */
+    header {
+      background-color: #111827;
+      color: #ffffff;
+      padding: 1.5rem 2rem;
+    }
+
+    .site-branding h1 {
+      font-size: 1.75rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .site-branding p {
+      color: #9ca3af;
+      font-size: 0.95rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: #d1d5db;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* Main Layout */
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 2.5fr 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Article */
+    article {
+      background-color: #ffffff;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    article header {
+      background: none;
+      color: inherit;
+      padding: 0 0 1.25rem 0;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 1.5rem;
+    }
+
+    article header h2 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 0.5rem;
+    }
+
+    .article-meta {
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+
+    article p {
+      margin-bottom: 1.15rem;
+    }
+
+    article h3 {
+      margin: 1.75rem 0 0.75rem;
+      color: #111827;
+    }
+
+    /* Figure & Image */
+    figure {
+      margin: 1.5rem 0;
+      text-align: center;
+    }
+
+    figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    figcaption {
+      font-size: 0.875rem;
+      color: #6b7280;
+      margin-top: 0.5rem;
+      font-style: italic;
+    }
+
+    /* Responsive Iframe */
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 6px;
+      margin: 1.5rem 0;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Author Box / Address */
+    .author-bio {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #e5e7eb;
+      font-size: 0.95rem;
+    }
+
+    address {
+      font-style: normal;
+      color: #4b5563;
+      margin-top: 0.25rem;
+    }
+
+    address a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    /* Sidebar / Aside */
+    aside {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .sidebar-card {
+      background-color: #ffffff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    .sidebar-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 2px solid #10b981;
+      padding-bottom: 0.35rem;
+    }
+
+    .sidebar-card ul {
+      list-style: none;
+    }
+
+    .sidebar-card li {
+      margin-bottom: 0.5rem;
+    }
+
+    .sidebar-card a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .sidebar-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 1.5rem 2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #d1d5db;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header>
+    <div class="site-branding">
+      <h1>CityScape Journal</h1>
+      <p>Exploring sustainable architecture, urban design, and modern living</p>
+    </div>
+
+    <!-- Primary Navigation -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+
+    <!-- Primary Blog Article -->
+    <article>
+      <header>
+        <h2>How Micro-Forests Are Cooling Modern Cities</h2>
+        <p class="article-meta">
+          Published on <time datetime="2026-12-26">December 26, 2026</time> &middot; 5 min read
+        </p>
+      </header>
+
+      <p>
+        As urban temperatures continue to rise, city planners are turning to an unexpected solution:
+        <strong>Miyawaki micro-forests</strong>. By planting dense, native vegetation in plots as small as
+        a few parking spaces, neighborhoods are lowering local temperatures and restoring biodiversity.
+      </p>
+
+      <!-- Figure with Caption -->
+      <figure>
+        <img 
+          src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80" 
+          alt="Dense green forest canopy letting sunlight filter through the leaves"
+        >
+        <figcaption>Dense native tree canopies absorb heat and provide vital shade in urban zones.</figcaption>
+      </figure>
+
+      <h3>Why Density Matters</h3>
+      <p>
+        Traditional park landscaping spaces trees far apart to encourage wide lawns. Micro-forests take
+        the opposite approach—planting three to five saplings per square meter. This competition encourages
+        trees to grow faster and develop self-sustaining root networks within just a few years.
+      </p>
+
+      <h3>See It in Action</h3>
+      <p>
+        Watch this short overview of how urban planners transform vacant concrete lots into thriving
+        miniature ecosystems:
+      </p>
+
+      <!-- Embedded Iframe -->
+      <div class="video-wrapper">
+        <iframe 
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+          title="Video about urban micro-forests"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p>
+        Whether it is a rooftop garden, a pocket park between apartment buildings, or a shaded bus stop,
+        small green interventions add up to healthier, more resilient cities.
+      </p>
+
+      <!-- Author Contact Information -->
+      <section class="author-bio" aria-label="About the author">
+        <h3>Written By</h3>
+        <address>
+          <strong>Nadia Mansour</strong> — Urban Ecology Editor<br>
+          Email: <a href="mailto:nadia@cityscapejournal.example">nadia@cityscapejournal.example</a><br>
+          Office: 42 Greenbelt Avenue, Suite 300
+        </address>
+      </section>
+    </article>
+
+    <!-- Sidebar Content -->
+    <aside aria-label="Related content and resources">
+      <section class="sidebar-card">
+        <h3>Related Articles</h3>
+        <ul>
+          <li><a href="#">5 Rooftop Gardens Worth Visiting</a></li>
+          <li><a href="#">Permeable Pavements Explained</a></li>
+          <li><a href="#">Designing Walkable Neighborhoods</a></li>
+        </ul>
+      </section>
+
+      <section class="sidebar-card">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="#">Urban Forestry</a></li>
+          <li><a href="#">Climate Resilience</a></li>
+          <li><a href="#">Architecture</a></li>
+        </ul>
+      </section>
+    </aside>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer>
+    <p>&copy; <time datetime="2026">2026</time> CityScape Journal. All rights reserved.</p>
+    <p>Questions? Reach out via <a href="mailto:hello@cityscapejournal.example">hello@cityscapejournal.example</a></p>
+  </footer>
+
+</body>
+</html>
